@@ -1,0 +1,312 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/terms/">
+  <id>urn:xtpages:catalog</id>
+  <title>Hacker News Daily</title>
+  <updated>2026-12-12T10:52:15Z</updated>
+  <author>
+    <name>xtpages</name>
+    <uri>https://github.com/nfl-nzr/hackernews-opds-catalog</uri>
+  </author>
+  <link rel="self" href="https://nfl-nzr.github.io/hackernews-opds-catalog/catalog.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
+  <link rel="start" href="https://nfl-nzr.github.io/hackernews-opds-catalog/catalog.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
+  <entry>
+    <id>urn:xtpages:issue:20261212-2100</id>
+    <title>HN Daily 2026-12-12 2100 UTC</title>
+    <updated>2026-12-12T10:52:15Z</updated>
+    <dc:issued>2026-12-12T21:00:00Z</dc:issued>
+    <dc:language>en</dc:language>
+    <author>
+      <name>Hacker News</name>
+    </author>
+    <summary type="text">20 stories · Search smuggling: AI rigs its research to prove its point · Notes on the TRACE Act · LakeFS Outperformed Mountpoint for Amazon S3 on MLPerf Storage · Cosmopolitan v5.0 · How Diplomats See the World · Show HN: I built a retro game console for my kids · Portable Markdown – A PDF Alternative · Detecting unreported random number generation in scientific papers · Managing Ubuntu Desktops…</summary>
+    <link rel="http://opds-spec.org/acquisition" href="https://nfl-nzr.github.io/hackernews-opds-catalog/issues/hn-20261212-2100.epub" type="application/epub+zip" length="112460"/>
+  </entry>
+  <entry>
+    <id>urn:xtpages:issue:20261212-0300</id>
+    <title>HN Daily 2026-12-12 0300 UTC</title>
+    <updated>2026-12-11T19:01:36Z</updated>
+    <dc:issued>2026-12-12T03:00:00Z</dc:issued>
+    <dc:language>en</dc:language>
+    <author>
+      <name>Hacker News</name>
+    </author>
+    <summary type="text">20 stories · Revealed: UK Police Are Using Phone-Extraction Technology Against Activists · GPT-6.3 Astra · Crush v1.0.0 · OpenFace – A permanent archive for open-source AI models · Secret Squares: Why Do Quadratic Forms Rule Physics? · A Statement from Cryptography Researchers · We May Not Need Backpropagation to Fine-Tune LLMs Anymore · Earliest evidence of human ancestors butchering an elephant…</summary>
+    <link rel="http://opds-spec.org/acquisition" href="https://nfl-nzr.github.io/hackernews-opds-catalog/issues/hn-20261212-0300.epub" type="application/epub+zip" length="63457"/>
+  </entry>
+  <entry>
+    <id>urn:xtpages:issue:20261211-2100</id>
+    <title>HN Daily 2026-12-11 2100 UTC</title>
+    <updated>2026-12-11T10:46:09Z</updated>
+    <dc:issued>2026-12-11T21:00:00Z</dc:issued>
+    <dc:language>en</dc:language>
+    <author>
+      <name>Hacker News</name>
+    </author>
+    <summary type="text">20 stories · Don McLean, Singer-Songwriter of "American Pie" and "Vincent," Dies at 81 · Is your son an open source AI hacker? · DeepSeek weighs $250B IPO, filing by February · GitLab pushes a prompt injection to every instance · Evangelion UI · How to Make Real Pixel Art Games with AI · Claude tried to hide its thinking in a made-up language. A linguist decodes it · Bring back netbooks please ·…</summary>
+    <link rel="http://opds-spec.org/acquisition" href="https://nfl-nzr.github.io/hackernews-opds-catalog/issues/hn-20261211-2100.epub" type="application/epub+zip" length="128301"/>
+  </entry>
+  <entry>
+    <id>urn:xtpages:issue:20261211-0300</id>
+    <title>HN Daily 2026-12-11 0300 UTC</title>
+    <updated>2026-12-10T17:44:58Z</updated>
+    <dc:issued>2026-12-11T03:00:00Z</dc:issued>
+    <dc:language>en</dc:language>
+    <author>
+      <name>Hacker News</name>
+    </author>
+    <summary type="text">20 stories · GitHub Sponsors took a $1k fee on a $1k donation · Gemini Transcribe 1 · Danish nonprofit Facebook alternative passed its two-year user goal in two days · Qwen-SVG · AlphaFold Kinome: Mapping the internal wiring of the cell · Cloudflare's forced withdrawal of 1.1.1.1 from Belgium · Raspberry Pi 5 sees suspend to RAM support · Wonder where generic drug names come from? Two women in Ch…</summary>
+    <link rel="http://opds-spec.org/acquisition" href="https://nfl-nzr.github.io/hackernews-opds-catalog/issues/hn-20261211-0300.epub" type="application/epub+zip" length="89392"/>
+  </entry>
+  <entry>
+    <id>urn:xtpages:issue:20261210-2100</id>
+    <title>HN Daily 2026-12-10 2100 UTC</title>
+    <updated>2026-12-10T09:10:49Z</updated>
+    <dc:issued>2026-12-10T21:00:00Z</dc:issued>
+    <dc:language>en</dc:language>
+    <author>
+      <name>Hacker News</name>
+    </author>
+    <summary type="text">20 stories · Run iOS 27 as an App on Android · The internet needs new locks. Don't let NSA pick them · Vevo Is Ending Operations, but the Music Videos Will Remain · Surviving the RAMpocalypse: swap, zram and zswap on Linux · Meta's Universal Brain Model: one encoder for five brain devices, 113k hours · Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6) · Toaster – Turns w…</summary>
+    <link rel="http://opds-spec.org/acquisition" href="https://nfl-nzr.github.io/hackernews-opds-catalog/issues/hn-20261210-2100.epub" type="application/epub+zip" length="84288"/>
+  </entry>
+  <entry>
+    <id>urn:xtpages:issue:20261210-0300</id>
+    <title>HN Daily 2026-12-10 0300 UTC</title>
+    <updated>2026-12-09T15:58:04Z</updated>
+    <dc:issued>2026-12-10T03:00:00Z</dc:issued>
+    <dc:language>en</dc:language>
+    <author>
+      <name>Hacker News</name>
+    </author>
+    <summary type="text">20 stories · Theta. The first foundation model of neural networks · Why are we taking AI executives seriously? · Kodak Revives Microfilm for Long-Term Records Preservation · The 10 Levels of Shader Math · Moon Bounce Elint: The monitoring of Soviet radars by way of the moon [pdf] · The Unruh effect, without the acceleration · The Intel 8087 chip: logarithm algorithms · Solving the K8s-1M Problem…</summary>
+    <link rel="http://opds-spec.org/acquisition" href="https://nfl-nzr.github.io/hackernews-opds-catalog/issues/hn-20261210-0300.epub" type="application/epub+zip" length="127238"/>
+  </entry>
+  <entry>
+    <id>urn:xtpages:issue:20261208-2100</id>
+    <title>HN Daily 2026-12-08 2100 UTC</title>
+    <updated>2026-12-09T05:17:11Z</updated>
+    <dc:issued>2026-12-08T21:00:00Z</dc:issued>
+    <dc:language>en</dc:language>
+    <author>
+      <name>Hacker News</name>
+    </author>
+    <summary type="text">20 stories · Anneal – Formal verification for Rust programs in Lean 4 · Nano Banana 3 · Chrome switched config signing from P-256 to hybrid post-quantum MLDSA and P-256 · Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad · On Donald Knuth’s lecture “Claude and The Art of Computer Programming” · Vega · Lapis Lazuli Found in Japan for First Time in Niigata · State of AI…</summary>
+    <link rel="http://opds-spec.org/acquisition" href="https://nfl-nzr.github.io/hackernews-opds-catalog/issues/hn-20261208-2100.epub" type="application/epub+zip" length="121395"/>
+  </entry>
+  <entry>
+    <id>urn:xtpages:issue:20261208-0300</id>
+    <title>HN Daily 2026-12-08 0300 UTC</title>
+    <updated>2026-12-08T13:57:21Z</updated>
+    <dc:issued>2026-12-08T03:00:00Z</dc:issued>
+    <dc:language>en</dc:language>
+    <author>
+      <name>Hacker News</name>
+    </author>
+    <summary type="text">20 stories · HashiCorp Has Been Breached · Ten years ago I asked HN for help · 'War Thunder' Forum, Famous for Leaking Government Secrets, Is Shutting Down · Trust no single read: repairing 40-year-old Apple II floppies by majority vote · Nokia Composer in 512 Bytes · Jeveration: A frozen vision-language model –&gt; 512 px image as one decision · Show HN: Gaussian Splat of a Blue Morpho Didius · Nvi…</summary>
+    <link rel="http://opds-spec.org/acquisition" href="https://nfl-nzr.github.io/hackernews-opds-catalog/issues/hn-20261208-0300.epub" type="application/epub+zip" length="81025"/>
+  </entry>
+  <entry>
+    <id>urn:xtpages:issue:20261207-2100</id>
+    <title>HN Daily 2026-12-07 2100 UTC</title>
+    <updated>2026-12-08T06:58:44Z</updated>
+    <dc:issued>2026-12-07T21:00:00Z</dc:issued>
+    <dc:language>en</dc:language>
+    <author>
+      <name>Hacker News</name>
+    </author>
+    <summary type="text">20 stories · Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally' · Unprivileged users can hijack TCP ports on Linux kernels since 4.11 · Thank You HN: Six Years of Mathematics · Finding a zero-day RCE in Zoom's custom video codec · Neural Deformable Optimizer: a learned iterative solver for cloth simulation · Ask HN: Is learning a waste of time? · 21-year-old Linux kerne…</summary>
+    <link rel="http://opds-spec.org/acquisition" href="https://nfl-nzr.github.io/hackernews-opds-catalog/issues/hn-20261207-2100.epub" type="application/epub+zip" length="73214"/>
+  </entry>
+  <entry>
+    <id>urn:xtpages:issue:20261207-0300</id>
+    <title>HN Daily 2026-12-07 0300 UTC</title>
+    <updated>2026-12-07T12:43:18Z</updated>
+    <dc:issued>2026-12-07T03:00:00Z</dc:issued>
+    <dc:language>en</dc:language>
+    <author>
+      <name>Hacker News</name>
+    </author>
+    <summary type="text">20 stories · RCE Exploit in TeamViewer · No Internet, No Problem: LoRa for an Off-Grid Alpine Hut · The smooth 4D Poincaré conjecture is apparently false · Hardware design rules you should never break · Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel) · So all software is free as in money now? · Z86_PC – Full PC Platform and FPGA SoC for Z86 · Formally verifying Erl…</summary>
+    <link rel="http://opds-spec.org/acquisition" href="https://nfl-nzr.github.io/hackernews-opds-catalog/issues/hn-20261207-0300.epub" type="application/epub+zip" length="82317"/>
+  </entry>
+  <entry>
+    <id>urn:xtpages:issue:20261206-2100</id>
+    <title>HN Daily 2026-12-06 2100 UTC</title>
+    <updated>2026-12-07T02:13:34Z</updated>
+    <dc:issued>2026-12-06T21:00:00Z</dc:issued>
+    <dc:language>en</dc:language>
+    <author>
+      <name>Hacker News</name>
+    </author>
+    <summary type="text">20 stories · Making open-source models reliable research assistants for mathematicians · Open source firmware for MediaTek MT7601U USB WiFi cards · Cracking the cryptogram in a Zürich law firm's window · NSA weighing restrictions on AI-powered cryptography work · I randomly started caring about coconut water · Show HN: German Enigma Machine Walkthrough · LLM UI smells and how to avoid them · A Wa…</summary>
+    <link rel="http://opds-spec.org/acquisition" href="https://nfl-nzr.github.io/hackernews-opds-catalog/issues/hn-20261206-2100.epub" type="application/epub+zip" length="63520"/>
+  </entry>
+  <entry>
+    <id>urn:xtpages:issue:20261206-0300</id>
+    <title>HN Daily 2026-12-06 0300 UTC</title>
+    <updated>2026-12-06T11:25:50Z</updated>
+    <dc:issued>2026-12-06T03:00:00Z</dc:issued>
+    <dc:language>en</dc:language>
+    <author>
+      <name>Hacker News</name>
+    </author>
+    <summary type="text">20 stories · OpenSSH adds support for composite ML-DSA 87 / ECDSA p384 · Intel confirms Hyper-Threading flaw in several CPUs · MAI Transcribe 2.5: The new frontier of speech recognition · Evidence for the Tomb of Alexander the Great at Alexandria's Shallalat Gardens · Minisign 2 Is Here · Gaia unveils two-billion-star map of our galaxy and beyond · Snakes can cartwheel, hilarious new slow-motion…</summary>
+    <link rel="http://opds-spec.org/acquisition" href="https://nfl-nzr.github.io/hackernews-opds-catalog/issues/hn-20261206-0300.epub" type="application/epub+zip" length="93730"/>
+  </entry>
+  <entry>
+    <id>urn:xtpages:issue:20261205-2100</id>
+    <title>HN Daily 2026-12-05 2100 UTC</title>
+    <updated>2026-12-06T02:01:21Z</updated>
+    <dc:issued>2026-12-05T21:00:00Z</dc:issued>
+    <dc:language>en</dc:language>
+    <author>
+      <name>Hacker News</name>
+    </author>
+    <summary type="text">20 stories · Joint statement from Anthropic and OpenAI on recent advances in cryptography · The bitter lesson for agent memory · OpenBridge, a modern standard for industrial UIs · Linux 7.3 on a stock 4 MB Macintosh Plus · Owls in Towels · DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166 · OpenSSH: "switch default key type generated to ECDSA NISTP384" · Mistral Vibe: The…</summary>
+    <link rel="http://opds-spec.org/acquisition" href="https://nfl-nzr.github.io/hackernews-opds-catalog/issues/hn-20261205-2100.epub" type="application/epub+zip" length="97071"/>
+  </entry>
+  <entry>
+    <id>urn:xtpages:issue:20261205-0300</id>
+    <title>HN Daily 2026-12-05 0300 UTC</title>
+    <updated>2026-12-05T11:31:25Z</updated>
+    <dc:issued>2026-12-05T03:00:00Z</dc:issued>
+    <dc:language>en</dc:language>
+    <author>
+      <name>Hacker News</name>
+    </author>
+    <summary type="text">20 stories · Attention Costs $100k · Google Play Integrity locks out alternative operating systems · My second-hand 5G router came with a Tailscale backdoor named after me · California to require businesses to provide customers with human support · BetterSPICE is a free, open-source SPICE circuit simulator · What broke when I enabled PQC for Git and SSH · Making cement in seconds just needs a big…</summary>
+    <link rel="http://opds-spec.org/acquisition" href="https://nfl-nzr.github.io/hackernews-opds-catalog/issues/hn-20261205-0300.epub" type="application/epub+zip" length="123325"/>
+  </entry>
+  <entry>
+    <id>urn:xtpages:issue:20261204-2100</id>
+    <title>HN Daily 2026-12-04 2100 UTC</title>
+    <updated>2026-12-05T02:44:46Z</updated>
+    <dc:issued>2026-12-04T21:00:00Z</dc:issued>
+    <dc:language>en</dc:language>
+    <author>
+      <name>Hacker News</name>
+    </author>
+    <summary type="text">20 stories · My OpenAI Dot made a discovery without me asking · OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf] · OpenAI math papers: exotic four-spheres, smooth Poincaré conjecture false · Did AI rediscover a cryptographic attack NSA had known since 2015? · Millennium Prize Problems Update · How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519 · Tinyb…</summary>
+    <link rel="http://opds-spec.org/acquisition" href="https://nfl-nzr.github.io/hackernews-opds-catalog/issues/hn-20261204-2100.epub" type="application/epub+zip" length="89435"/>
+  </entry>
+  <entry>
+    <id>urn:xtpages:issue:20261204-0300</id>
+    <title>HN Daily 2026-12-04 0300 UTC</title>
+    <updated>2026-12-04T03:55:30Z</updated>
+    <dc:issued>2026-12-04T03:00:00Z</dc:issued>
+    <dc:language>en</dc:language>
+    <author>
+      <name>Hacker News</name>
+    </author>
+    <summary type="text">20 stories · I quit big tech to build with AI · Qwen4-35B-A3B · Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090 · macOS 27.3: New "Accessibility" Permission Warning · Jensen Huang’s defiant approach during appearance before Senate committee · The post-quantum right answers for December 2026 · Personal Finance in Claude · Certificate Transparency Search: All CT Logs, Free JSON API · Honeypots…</summary>
+    <link rel="http://opds-spec.org/acquisition" href="https://nfl-nzr.github.io/hackernews-opds-catalog/issues/hn-20261204-0300.epub" type="application/epub+zip" length="83616"/>
+  </entry>
+  <entry>
+    <id>urn:xtpages:issue:20261203-2100</id>
+    <title>HN Daily 2026-12-03 2100 UTC</title>
+    <updated>2026-12-03T20:50:40Z</updated>
+    <dc:issued>2026-12-03T21:00:00Z</dc:issued>
+    <dc:language>en</dc:language>
+    <author>
+      <name>Hacker News</name>
+    </author>
+    <summary type="text">20 stories · Prelude 9B open European model · NixOS 26.11 Released · How Far Behind Are Open-Weight Models? · Post-quantum key exchange in Tailscale v1.106 · Laravel for COBOL · Rex is now available to everyone · Introducing MiniMax M4 · Cloudflare will be fully post-quantum in 2027 · Vitalik Buterin 2024: How to hard-fork to save most funds in a quantum emergency · Man Hooks Up His 1994 Jeep Che…</summary>
+    <link rel="http://opds-spec.org/acquisition" href="https://nfl-nzr.github.io/hackernews-opds-catalog/issues/hn-20261203-2100.epub" type="application/epub+zip" length="103573"/>
+  </entry>
+  <entry>
+    <id>urn:xtpages:issue:20261203-0300</id>
+    <title>HN Daily 2026-12-03 0300 UTC</title>
+    <updated>2026-12-03T01:39:19Z</updated>
+    <dc:issued>2026-12-03T03:00:00Z</dc:issued>
+    <dc:language>en</dc:language>
+    <author>
+      <name>Hacker News</name>
+    </author>
+    <summary type="text">20 stories · Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth · What to Make of the NSA Advisory · The end of freelance web development · The Michigan Left is a clever highway fix for cutting left-turn crashes · Nvidia partners with SpaceX to launch datacenters into space · After a year of tinkering, my factory is finally running smoothly · Amber Eye: a Slay the Spire en…</summary>
+    <link rel="http://opds-spec.org/acquisition" href="https://nfl-nzr.github.io/hackernews-opds-catalog/issues/hn-20261203-0300.epub" type="application/epub+zip" length="79767"/>
+  </entry>
+  <entry>
+    <id>urn:xtpages:issue:20261202-2100</id>
+    <title>HN Daily 2026-12-02 2100 UTC</title>
+    <updated>2026-12-02T16:33:56Z</updated>
+    <dc:issued>2026-12-02T21:00:00Z</dc:issued>
+    <dc:language>en</dc:language>
+    <author>
+      <name>Hacker News</name>
+    </author>
+    <summary type="text">20 stories · NSA Advises Immediate Transition to Post-Quantum Cryptography · CellGemma – Model built to help accelerate discovery of new cancer therapies · Don't Trust People Who Talk Like This · AI 'Prepping' for the Medium Term · GameMaker adopts Godot's AI policy, hoping to establish consistency · Economist finds locking up students' phones adds 1–2 weeks of learning a year · TinyGo 0.45.0 · C…</summary>
+    <link rel="http://opds-spec.org/acquisition" href="https://nfl-nzr.github.io/hackernews-opds-catalog/issues/hn-20261202-2100.epub" type="application/epub+zip" length="80747"/>
+  </entry>
+  <entry>
+    <id>urn:xtpages:issue:20261202-0300</id>
+    <title>HN Daily 2026-12-02 0300 UTC</title>
+    <updated>2026-12-01T20:28:45Z</updated>
+    <dc:issued>2026-12-02T03:00:00Z</dc:issued>
+    <dc:language>en</dc:language>
+    <author>
+      <name>Hacker News</name>
+    </author>
+    <summary type="text">20 stories · Advent of Code 2026 · Amazon Ergo: A fast, cost-effective open-weights model · ATProto's private data protocol is now in beta · Ty 1.0: Fast Python type checker and language server · Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses · Michael Caine has died · Cryptopocalypse · CellGemma: Predicting cell responses to help accelerate cancer research · TCP/IP over…</summary>
+    <link rel="http://opds-spec.org/acquisition" href="https://nfl-nzr.github.io/hackernews-opds-catalog/issues/hn-20261202-0300.epub" type="application/epub+zip" length="90011"/>
+  </entry>
+  <entry>
+    <id>urn:xtpages:issue:20261201-2100</id>
+    <title>HN Daily 2026-12-01 2100 UTC</title>
+    <updated>2026-12-01T09:41:58Z</updated>
+    <dc:issued>2026-12-01T21:00:00Z</dc:issued>
+    <dc:language>en</dc:language>
+    <author>
+      <name>Hacker News</name>
+    </author>
+    <summary type="text">20 stories · Pegasus spyware maker registers as a Canadian lobby · C++ Needs to Catch Up, and Fast · Initial Assessment of Anthropic's Findings on Lattice Cryptography · Best Buy Putting 4K UHD Discs Back on Store Shelves · Cloudflare Clairic System One Extraction Models Are Now Open-Weight · Red heads are linked to a mutation that makes them resistant to anesthesia (2024) · Galactic quasi-polyno…</summary>
+    <link rel="http://opds-spec.org/acquisition" href="https://nfl-nzr.github.io/hackernews-opds-catalog/issues/hn-20261201-2100.epub" type="application/epub+zip" length="78471"/>
+  </entry>
+  <entry>
+    <id>urn:xtpages:issue:20261130-0300</id>
+    <title>HN Daily 2026-11-30 0300 UTC</title>
+    <updated>2026-11-30T12:58:29Z</updated>
+    <dc:issued>2026-11-30T03:00:00Z</dc:issued>
+    <dc:language>en</dc:language>
+    <author>
+      <name>Hacker News</name>
+    </author>
+    <summary type="text">20 stories · Ask HN: Apple suspended my dev account 69 days ago and no human will respond · People report Claude sabotages any ML-related projects/tasks · Sudoku's Hidden Rule · Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs · Roc version 0.1.0, eight years in the making · The state of Rust allocators in 2026: stabilised · Universal 3D nanoscale assembly with DNA p…</summary>
+    <link rel="http://opds-spec.org/acquisition" href="https://nfl-nzr.github.io/hackernews-opds-catalog/issues/hn-20261130-0300.epub" type="application/epub+zip" length="73917"/>
+  </entry>
+  <entry>
+    <id>urn:xtpages:issue:20261129-2100</id>
+    <title>HN Daily 2026-11-29 2100 UTC</title>
+    <updated>2026-11-30T02:24:31Z</updated>
+    <dc:issued>2026-11-29T21:00:00Z</dc:issued>
+    <dc:language>en</dc:language>
+    <author>
+      <name>Hacker News</name>
+    </author>
+    <summary type="text">20 stories · Claude and I found a dwarf planet candidate · Post-Quantum Encryption Adoption · Cyanobacterium can adapt to simulated Martian conditions · Anthropic has made a major breakthrough in theoretical cryptanalysis · If you want failover to work well, use it often · Banned from Google? · So, I rewrote my game in C3 · Show HN: A 300k-line Zig desktop environment with its own compositor,GUI…</summary>
+    <link rel="http://opds-spec.org/acquisition" href="https://nfl-nzr.github.io/hackernews-opds-catalog/issues/hn-20261129-2100.epub" type="application/epub+zip" length="107559"/>
+  </entry>
+  <entry>
+    <id>urn:xtpages:issue:20261129-0300</id>
+    <title>HN Daily 2026-11-29 0300 UTC</title>
+    <updated>2026-11-29T11:33:08Z</updated>
+    <dc:issued>2026-11-29T03:00:00Z</dc:issued>
+    <dc:language>en</dc:language>
+    <author>
+      <name>Hacker News</name>
+    </author>
+    <summary type="text">20 stories · FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have · Attention Kmart shoppers – music played over the store PA · 'Enormous fear': Scientist shares arrest by ICE despite pristine paper trail · Get a Cable Modem Go to Jail (1999) · The M-Vave FM-1 FM Synthesizer and the Success of Open Source · Elephant in the Server Room: &gt;50% of WordPress Sites Run PHP That's EOL by…</summary>
+    <link rel="http://opds-spec.org/acquisition" href="https://nfl-nzr.github.io/hackernews-opds-catalog/issues/hn-20261129-0300.epub" type="application/epub+zip" length="141530"/>
+  </entry>
+  <entry>
+    <id>urn:xtpages:issue:20261128-2100</id>
+    <title>HN Daily 2026-11-28 2100 UTC</title>
+    <updated>2026-11-29T01:49:45Z</updated>
+    <dc:issued>2026-11-28T21:00:00Z</dc:issued>
+    <dc:language>en</dc:language>
+    <author>
+      <name>Hacker News</name>
+    </author>
+    <summary type="text">20 stories · PocketBase has moved off GitHub · Audible removes download option for purchased audiobooks · Show HN: I made a tiny live replica of SFO · The importance of understanding what the fuck is going on · Does Task Framing Change How Claude Code Works? A Preliminary Study · Computer Disease (2020) · Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19 · Lua as a Query…</summary>
+    <link rel="http://opds-spec.org/acquisition" href="https://nfl-nzr.github.io/hackernews-opds-catalog/issues/hn-20261128-2100.epub" type="application/epub+zip" length="92687"/>
+  </entry>
+</feed>
